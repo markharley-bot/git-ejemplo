@@ -1,0 +1,28 @@
+[
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "Worker",
+        "importPath": "worker",
+        "description": "worker",
+        "isExtraImport": true,
+        "detail": "worker",
+        "documentation": {}
+    },
+    {
+        "label": "Worker",
+        "kind": 6,
+        "importPath": "worker",
+        "description": "worker",
+        "peekOfCode": "class Worker:\n    def __init__(self, name):\n        #atributo propio del objeto\n        self.name = name\n    async def process(self, data):\n        print(f\"{self.name} procesando {data}...\")\n        #colocamos una tarea lemta para ver la concurrencia\n        #await libera al hilo mientras simula trabajar\n        await asyncio.sleep(1) \n        return f\"{self.name} termino: {data}\"",
+        "detail": "worker",
+        "documentation": {}
+    }
+]
